@@ -33,10 +33,10 @@ The top level directory structure groups source code and input files as follow:
 
 # Understanding how CESM/MOM6 works
 
-Below are some pseudocode examples intended to demostrate how CESM/MOM6 works:
+Below are some pseudocode examples intended to demonstrate how CESM/MOM6 works:
 
 | Example           | Purpose |
 | --------------    | ------- |
-| Top-level calls   | Top-level code organization in CESM/MOM6  |
+| [MOM6/Coupler interface](https://github.com/NCAR/MOM6/wiki/MOM6-Coupler-Interface)   | This is how MOM6 is initialized, run and finalized.|
 
 
