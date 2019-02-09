@@ -37,6 +37,6 @@ Below are some pseudocode examples intended to demonstrate how CESM/MOM6 works:
 
 | Example           | Purpose |
 | --------------    | ------- |
-| [Coupler interface](https://github.com/NCAR/MOM6/wiki/MOM6-Coupler-Interface)   | This is how CESM/MOM6 is initialized, run and finalized.|
+| [Coupler interface](https://github.com/NCAR/MOM6/wiki/Coupler-Interface)   | This is how CESM/MOM6 is initialized, run and finalized.|
 
 
