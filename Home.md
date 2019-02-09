@@ -20,7 +20,7 @@ Useful presentations:
 
 # What files are what
 
-The top level directory structure groups source code and input files as follow:
+The top-level directory structure is organized as follow:
 
 | File/directory    | Purpose |
 | --------------    | ------- |
@@ -37,6 +37,6 @@ Below are some pseudocode examples intended to demonstrate how CESM/MOM6 works:
 
 | Example           | Purpose |
 | --------------    | ------- |
-| [MOM6/Coupler interface](https://github.com/NCAR/MOM6/wiki/MOM6-Coupler-Interface)   | This is how MOM6 is initialized, run and finalized.|
+| [Coupler interface](https://github.com/NCAR/MOM6/wiki/MOM6-Coupler-Interface)   | This is how CESM/MOM6 is initialized, run and finalized.|
 
 
