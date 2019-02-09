@@ -1,4 +1,4 @@
-# MOM6 Coupler Interface
+# CESM/MOM6 Coupler Interface
 
 Below is a quick description of the five modules included in the mct_driver:
 
