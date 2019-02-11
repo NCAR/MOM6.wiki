@@ -21,7 +21,7 @@ Contain a structure to the forcing fields which may be used to drive MOM6. Conve
 This is the top level module for the MOM6 ocean model.  It contains routines
 for initialization (**ocean_model_init**), termination (**ocean_model_end**) and update (**update_ocean_model**) of ocean model state.
 
-## Simplified diagram for the MCT cap
+## Simplified diagram 
 
 To enable the links to the subroutines, please access the original [diagram](https://docs.google.com/drawings/d/1rV1623LuzDd5oUA2pZ3ZukmDzulDCQSMFmv-V32r1Qs/edit?usp=sharing).
 
