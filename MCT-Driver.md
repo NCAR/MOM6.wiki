@@ -1,6 +1,4 @@
-# CESM/MOM6 MCT Driver
-
-Below is a quick description of the five modules included in the [mct_driver](https://github.com/NCAR/MOM6/tree/dev/ncar/config_src/mct_driver):
+Below is a quick description of the five modules included in the CESM/MOM6 [mct_driver](https://github.com/NCAR/MOM6/tree/dev/ncar/config_src/mct_driver):
 
 #### `MOM6/config_src/mct_driver/ocn_comp_mct.F90`
 
