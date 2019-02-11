@@ -35,8 +35,8 @@ The top-level directory structure is organized as follow:
 
 Below are some pseudocode examples intended to demonstrate how CESM/MOM6 works:
 
-| Example           | Purpose |
+| Name           | Purpose |
 | --------------    | ------- |
-| [Coupler interface](https://github.com/NCAR/MOM6/wiki/Coupler-Interface)   | This is how CESM/MOM6 is initialized, run and finalized.|
+| [MCT Driver](https://github.com/NCAR/MOM6/wiki/MCT-Driver)   | This is how CESM/MOM6 is initialized, run and finalized.|
 
 
