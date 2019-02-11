@@ -1,4 +1,4 @@
-# CESM/MOM6 Coupler Interface
+# CESM/MOM6 MCT Driver
 
 Below is a quick description of the five modules included in the [mct_driver](https://github.com/NCAR/MOM6/tree/dev/ncar/config_src/mct_driver):
 
