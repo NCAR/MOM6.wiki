@@ -1,6 +1,6 @@
 # CESM/MOM6 Coupler Interface
 
-Below is a quick description of the five modules included in the mct_driver:
+Below is a quick description of the five modules included in the [mct_driver](https://github.com/NCAR/MOM6/tree/dev/ncar/config_src/mct_driver):
 
 #### `MOM6/config_src/mct_driver/ocn_comp_mct.F90`
 
@@ -25,6 +25,6 @@ for initialization (**ocean_model_init**), termination (**ocean_model_end**) and
 
 ## Simplified diagram for the MCT cap
 
-You should access the original [diagram](https://docs.google.com/drawings/d/1rV1623LuzDd5oUA2pZ3ZukmDzulDCQSMFmv-V32r1Qs/edit?usp=sharing) in case you want to take advantage of the links to the subroutines.
+To enable the links to the subroutines, please access the original [diagram](https://docs.google.com/drawings/d/1rV1623LuzDd5oUA2pZ3ZukmDzulDCQSMFmv-V32r1Qs/edit?usp=sharing).
 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vQ1EDBtqqV2XPF9MfckU6xD91xCQmrNk5-CcyeQulTHZFj3h1Eehtp0U1sbb7xPXzxlrlRduAM4W-bl/pub?w=960&amp;h=620">
