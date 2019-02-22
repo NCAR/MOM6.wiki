@@ -16,7 +16,14 @@ Useful presentations:
 
 * [MOM6 Tutorial ](https://adcroft.github.io/2017/03/02/MOM6-tutorial.html)
 * [MOM6 Overview](https://adcroft.github.io/2017/02/28/MOM6-overview.html)
+* [Overview, discretization, and time-stepping](https://docs.google.com/presentation/d/193cl3x7roaF4nuww8d3d694RIYoowEp26j7lLJql4hs/edit?usp=sharing)
+
 * [MOM6 ALE Algorithm](https://adcroft.github.io/2017/03/01/MOM6-ALE-algorithm.html)
+* [Subgrid-scale horizontal physics](https://docs.google.com/presentation/d/1V5Lb1nIK0S1DMarZjrWvNeBx0GrBOJPeQ-nVCq_J0W8/edit?usp=sharing)
+* [Boundary layers and parameterizing vertical turbulence](https://docs.google.com/presentation/d/18zIveDRGOitefc5tiJJBvlN4u4Y_vLkTX_mtMZDykZ0/edit?usp=sharing)
+
+
+
 
 # What files are what
 
