@@ -8,7 +8,7 @@ This is the MOM6 source code.
 
 # Where to find instructions 
 
-Check the [CESM/MOM6 Quick Start](https://github.com/ESCOMP/MOM_interface/wiki/Quick-Start) for instructions on how to run C- and G-compsets.
+Check the [CESM/MOM6 Quick Start](https://github.com/ESCOMP/MOM_interface/wiki/Quickstart) for instructions on how to run C- and G-compsets.
 
 [Source code documentation](http://mom6.readthedocs.io/) is hosted on read the docs.
 
